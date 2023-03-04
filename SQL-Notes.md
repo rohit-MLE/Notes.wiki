@@ -31,6 +31,24 @@ Id | Title | Director | Year | Length_minutes
 </body>
 </html>
 
+SELECT * FROM Movies WHERE Director like "John Lasseter";
+
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+1 | Toy Story | John Lasseter | 1995 | 81
+2 | A Bug's Life | John Lasseter | 1998 | 95
+3 | Toy Story 2 | John Lasseter | 1999 | 93
+7 | Cars | John Lasseter | 2006 | 117
+12 | Cars 2 | John Lasseter | 2011 | 120
+
+<!--EndFragment-->
+</body>
+</html>
+
 <!--EndFragment-->
 </body>
 </html>
