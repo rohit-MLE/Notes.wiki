@@ -14,5 +14,23 @@ IN (…) | String exists in a list | col_name IN ("A", "B", "C")
 NOT IN (…) | String does not exist in a list | col_name NOT IN ("D", "E", "F")
 
 <!--EndFragment-->
+
+<!--StartFragment-->
+SELECT * FROM Movies WHERE Title like "%Toy%";
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+1 | Toy Story | John Lasseter | 1995 | 81
+3 | Toy Story 2 | John Lasseter | 1999 | 93
+11 | Toy Story 3 | Lee Unkrich | 2010 | 103
+
+<!--EndFragment-->
+</body>
+</html>
+
+<!--EndFragment-->
 </body>
 </html>
