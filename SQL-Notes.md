@@ -86,6 +86,60 @@ Id | Title | Director | Year | Length_minutes
 <!--EndFragment-->
 </body>
 </html>
+
+SELECT DISTINCT director FROM movies
+ORDER BY director ASC;
+
+<html>
+<body>
+<!--StartFragment-->
+
+Director
+--
+Andrew Stanton
+Brad Bird
+Brenda Chapman
+Dan Scanlon
+John Lasseter
+Lee Unkrich
+Pete Docter
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT * FROM movies ORDER BY year DESC LIMIT 4;
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+5 | Monsters University | Dan Scanlon | 2013 | 110
+13 | Brave | Brenda Chapman | 2012 | 102
+9 | Cars 2 | John Lasseter | 2011 | 120
+7 | Toy Story 3 | Lee Unkrich | 2010 | 103
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT * FROM movies ORDER BY title ASC LIMIT 5;
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+6 | A Bug's Life | John Lasseter | 1998 | 95
+13 | Brave | Brenda Chapman | 2012 | 102
+11 | Cars | John Lasseter | 2006 | 117
+9 | Cars 2 | John Lasseter | 2011 | 120
+4 | Finding Nemo | Andrew Stanton | 2003 | 107
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
