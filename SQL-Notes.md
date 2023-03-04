@@ -141,17 +141,84 @@ Id | Title | Director | Year | Length_minutes
 </body>
 </html>
 
+SELECT title FROM movies
+ORDER BY title ASC
+LIMIT 5 OFFSET 5;
+
 <html>
 <body>
 <!--StartFragment-->
 
-Id | Title | Director | Year | Length_minutes
--- | -- | -- | -- | --
-6 | A Bug's Life | John Lasseter | 1998 | 95
-13 | Brave | Brenda Chapman | 2012 | 102
-11 | Cars | John Lasseter | 2006 | 117
-9 | Cars 2 | John Lasseter | 2011 | 120
-4 | Finding Nemo | Andrew Stanton | 2003 | 107
+Title
+--
+Monsters University
+Monsters, Inc.
+Ratatouille
+The Incredibles
+Toy Story
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT city, population FROM north_american_cities
+WHERE country LIKE "Mexico"
+ORDER BY population DESC
+LIMIT 2;
+
+<html>
+<body>
+<!--StartFragment-->
+
+City | Population
+-- | --
+Mexico City | 8555500
+Ecatepec de Morelos | 1742000
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT title, Domestic_sales, International_sales FROM movies INNER JOIN Boxoffice ON Movies.ID = Boxoffice.Movie_id;
+<html>
+<body>
+<!--StartFragment-->
+
+Title | Domestic_sales | International_sales
+-- | -- | --
+Finding Nemo | 380843261 | 555900000
+Monsters University | 268492764 | 475066843
+Ratatouille | 206445654 | 417277164
+Cars 2 | 191452396 | 368400000
+Toy Story 2 | 245852179 | 239163000
+The Incredibles | 261441092 | 370001000
+WALL-E | 223808164 | 297503696
+Toy Story 3 | 415004880 | 648167031
+Toy Story | 191796233 | 170162503
+Cars | 244082982 | 217900167
+
+<!--EndFragment-->
+</body>
+</html>
+SELECT title, Domestic_sales, International_sales FROM movies INNER *JOIN* Boxoffice ON Movies.ID = Boxoffice.Movie_id
+WHERE International_sales > Domestic_sales;
+
+<html>
+<body>
+<!--StartFragment-->
+
+Title | Domestic_sales | International_sales
+-- | -- | --
+Finding Nemo | 380843261 | 555900000
+Monsters University | 268492764 | 475066843
+Ratatouille | 206445654 | 417277164
+Cars 2 | 191452396 | 368400000
+The Incredibles | 261441092 | 370001000
+WALL-E | 223808164 | 297503696
+Toy Story 3 | 415004880 | 648167031
+Up | 293004164 | 438338580
+A Bug's Life | 162798565 | 200600000
+Brave | 237283207 | 301700000
 
 <!--EndFragment-->
 </body>
