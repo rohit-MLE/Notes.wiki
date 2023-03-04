@@ -200,7 +200,7 @@ Cars | 244082982 | 217900167
 <!--EndFragment-->
 </body>
 </html>
-SELECT title, Domestic_sales, International_sales FROM movies INNER *JOIN* Boxoffice ON Movies.ID = Boxoffice.Movie_id
+SELECT title, Domestic_sales, International_sales FROM movies INNER **JOIN **Boxoffice ON Movies.ID = Boxoffice.Movie_id
 WHERE International_sales > Domestic_sales;
 
 <html>
