@@ -294,6 +294,37 @@ Building_name | Role
 <!--EndFragment-->
 </body>
 </html>
+SELECT name, role FROM employees WHERE building IS NULL;
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Role
+-- | --
+Yancy I. | Engineer
+Oliver P. | Artist
+
+<!--EndFragment-->
+</body>
+</html>
+SELECT DISTINCT building_name
+FROM buildings 
+  LEFT JOIN employees
+    ON building_name = building
+WHERE role IS NULL;
+
+<html>
+<body>
+<!--StartFragment-->
+
+Building_name
+--
+1w
+2e
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
