@@ -49,6 +49,43 @@ Id | Title | Director | Year | Length_minutes
 </body>
 </html>
 
+
+SELECT * FROM Movies WHERE Director NOT LIKE "John Lasseter";
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+4 | Monsters, Inc. | Pete Docter | 2001 | 92
+5 | Finding Nemo | Andrew Stanton | 2003 | 107
+6 | The Incredibles | Brad Bird | 2004 | 116
+8 | Ratatouille | Brad Bird | 2007 | 115
+9 | WALL-E | Andrew Stanton | 2008 | 104
+10 | Up | Pete Docter | 2009 | 101
+11 | Toy Story 3 | Lee Unkrich | 2010 | 103
+13 | Brave | Brenda Chapman | 2012 | 102
+14 | Monsters University | Dan Scanlon | 2013 | 110
+87 | WALL-G | Brenda Chapman | 2042 | 97
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT * FROM Movies WHERE Title LIKE "WALL-%";
+
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+9 | WALL-E | Andrew Stanton | 2008 | 104
+87 | WALL-G | Brenda Chapman | 2042 | 97
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
