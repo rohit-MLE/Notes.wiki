@@ -200,7 +200,7 @@ Cars | 244082982 | 217900167
 <!--EndFragment-->
 </body>
 </html>
-SELECT title, Domestic_sales, International_sales FROM movies INNER **JOIN ** Boxoffice ON Movies.ID = Boxoffice.Movie_id
+SELECT title, Domestic_sales, International_sales FROM movies INNER JOIN Boxoffice ON Movies.ID = Boxoffice.Movie_id
 WHERE International_sales > Domestic_sales;
 
 <html>
@@ -219,6 +219,77 @@ Toy Story 3 | 415004880 | 648167031
 Up | 293004164 | 438338580
 A Bug's Life | 162798565 | 200600000
 Brave | 237283207 | 301700000
+
+<!--EndFragment-->
+</body>
+</html>
+Depending on how you want to analyze the data, the INNER JOIN we used last lesson might not be sufficient because the resulting table only contains data that belongs in both of the tables.
+
+If the two tables have asymmetric data, which can easily happen when data is entered in different stages, then we would have to use a LEFT JOIN, RIGHT JOIN or FULL JOIN instead to ensure that the data you need is not left out of the results.
+
+Like the INNER JOIN these three new joins have to specify which column to join the data on.
+When joining table A to table B, a LEFT JOIN simply includes rows from A regardless of whether a matching row is found in B. The RIGHT JOIN is the same, but reversed, keeping rows in B regardless of whether a match is found in A. Finally, a FULL JOIN simply means that rows from both tables are kept, regardless of whether a matching row exists in the other table.
+
+When using any of these new joins, you will likely have to write additional logic to deal with NULLs in the result and constraints (more on this in the next lesson).
+
+Building table
+<html>
+<body>
+<!--StartFragment-->
+
+Building_name | Capacity
+-- | --
+1e | 24
+1w | 32
+2e | 16
+2w | 20
+
+<!--EndFragment-->
+</body>
+</html>
+
+Employee table
+<html>
+<body>
+<!--StartFragment-->
+
+Role | Name | Building | Years_employed
+-- | -- | -- | --
+Engineer | Becky A. | 1e | 4
+Engineer | Dan B. | 1e | 2
+Engineer | Sharon F. | 1e | 6
+Engineer | Dan M. | 1e | 4
+Engineer | Malcom S. | 1e | 1
+Artist | Tylar S. | 2w | 2
+Artist | Sherman D. | 2w | 8
+Artist | Jakob J. | 2w | 6
+Artist | Lillia A. | 2w | 7
+Artist | Brandon J. | 2w | 7
+Manager | Scott K. | 1e | 9
+Manager | Shirlee M. | 1e | 3
+Manager | Daria O. | 2w | 6
+
+<!--EndFragment-->
+</body>
+</html>
+
+SELECT DISTINCT building_name, role 
+FROM buildings 
+  LEFT JOIN employees
+    ON building_name = building;
+
+<html>
+<body>
+<!--StartFragment-->
+
+Building_name | Role
+-- | --
+1e | Engineer
+1e | Manager
+1w |  
+2e |  
+2w | Artist
+2w | Manager
 
 <!--EndFragment-->
 </body>
