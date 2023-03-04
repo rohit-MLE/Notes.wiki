@@ -140,6 +140,22 @@ Id | Title | Director | Year | Length_minutes
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+Id | Title | Director | Year | Length_minutes
+-- | -- | -- | -- | --
+6 | A Bug's Life | John Lasseter | 1998 | 95
+13 | Brave | Brenda Chapman | 2012 | 102
+11 | Cars | John Lasseter | 2006 | 117
+9 | Cars 2 | John Lasseter | 2011 | 120
+4 | Finding Nemo | Andrew Stanton | 2003 | 107
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
